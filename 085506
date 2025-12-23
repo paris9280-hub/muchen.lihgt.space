@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沐澄光之所｜找回屬於自己的光之所在</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* 低飽和澄光色調系 */
+            --cheng-accent: #c9a66b;    /* 磨砂金：低飽和的黃澄色 */
+            --cheng-soft: #f4ebd0;      /* 香檳色：背景點綴 */
+            --cheng-light: #f9f7f2;     /* 晨曦白：主背景 */
+            --cheng-deep: #5d544b;      /* 暖炭褐：文字與深色背景 */
+            --cheng-warm-bg: #fdf6e3;   /* 淺淺暖黃：價目表重點色 */
+            --cheng-mist: rgba(201, 166, 107, 0.1);
+        }
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--cheng-light);
+            color: var(--cheng-deep);
+            scroll-behavior: smooth;
+            font-weight: 300;
+        }
+        h1, h2, h3, h4, .font-bold {
+            font-weight: 700;
+            color: #4a453e;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(249, 247, 242, 0.7), rgba(249, 247, 242, 0.3)), 
+                        url('Banner_1.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .card-warm-hover {
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            background-color: white;
+            border: 1px solid rgba(201, 166, 107, 0.2);
+        }
+        .card-warm-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(201, 166, 107, 0.1);
+            background-color: #fdfbf7;
+            border-color: var(--cheng-accent);
+        }
+        .btn-cheng {
+            background-color: var(--cheng-accent);
+            color: white;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(201, 166, 107, 0.2);
+        }
+        .btn-cheng:hover {
+            background-color: #b08d55;
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(201, 166, 107, 0.3);
+        }
+        .section-underline::after {
+            content: "";
+            display: block;
+            width: 35px;
+            height: 2px;
+            background: var(--cheng-accent);
+            margin: 15px auto;
+            border-radius: 2px;
+            opacity: 0.6;
+        }
+        .glow-soft {
+            text-shadow: 0 0 15px rgba(201, 166, 107, 0.15);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(201, 166, 107, 0.1);
+        }
+        .logo-img {
+            height: 40px;
+            width: auto;
+            object-fit: contain;
+        }
+        .hero-logo {
+            max-width: 120px;
+            margin: 0 auto 1.5rem;
+            filter: drop-shadow(0 0 10px rgba(201, 166, 107, 0.2));
+        }
+        p {
+            letter-spacing: 0.03em;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 導航欄 -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="Muchen Logo_1.jpg" alt="沐澄光之所 Logo" class="logo-img" onerror="this.style.display='none'">
+                <div class="text-xl font-bold tracking-[0.2em] text-stone-700">沐澄光之所</div>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-stone-500">
+                <a href="#about" class="hover:text-[#c9a66b] transition">關於沐澄</a>
+                <a href="#themes" class="hover:text-[#c9a66b] transition">探索主題</a>
+                <a href="#services" class="hover:text-[#c9a66b] transition">服務項目</a>
+                <a href="#notice" class="hover:text-[#c9a66b] transition">行前須知</a>
+            </div>
+            <a href="https://lin.ee/05af1Ag" target="_blank" class="btn-cheng text-white px-6 py-2.5 rounded-full text-xs font-bold tracking-wider">預約諮詢</a>
+        </div>
+    </nav>
+
+    <!-- Hero 區塊 -->
+    <section class="hero-section min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-4xl text-center animate__animated animate__fadeIn">
+            <img src="Muchen Logo_1.jpg" alt="沐澄 Logo" class="hero-logo animate__animated animate__zoomIn" onerror="this.style.display='none'">
+            <h2 class="text-stone-500 text-sm mb-6 tracking-[0.5em] font-medium glow-soft">✨ 沐澄光之所｜催眠 Hypnosis</h2>
+            <h1 class="text-4xl md:text-5xl font-black mb-10 text-stone-800 leading-tight tracking-tight">
+                沐浴在澄光溫暖中<br>
+                <span class="text-[#c9a66b]">找回屬於自己的光之所在</span>
+            </h1>
+            <p class="text-base md:text-lg text-stone-500 mb-12 leading-loose max-w-2xl mx-auto font-light">
+                我們相信，每個人的內心都有一道溫柔的光。<br>
+                在沐澄，我們陪你放慢節奏，在低飽和的靜謐中，重拾那份清澈的力量。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-5">
+                <a href="#services" class="btn-cheng px-12 py-4 rounded-full font-bold text-sm tracking-widest text-center">開始探索</a>
+                <a href="#themes" class="bg-white/40 border border-[#c9a66b]/30 text-stone-600 px-12 py-4 rounded-full hover:bg-white/60 transition duration-300 font-bold text-sm text-center">適合主題</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 介紹區塊 -->
+    <section id="about" class="py-24 px-6 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-[#f4ebd0]/30 rounded-full blur-[100px] -mr-32"></div>
+        <div class="max-w-3xl mx-auto text-center relative z-10">
+            <h2 class="text-2xl font-bold mb-12 section-underline">關於沐澄光之所</h2>
+            <div class="text-stone-500 leading-loose space-y-8 text-lg font-light">
+                <p class="text-[#c9a66b] font-medium tracking-widest text-xl mb-4 italic">
+                    『沐浴在澄光溫暖中 找回屬於自己的光之所在』
+                </p>
+                <p>
+                    在這個繁忙的世界，我們往往容易遺落了最初的自己。
+                </p>
+                <p>
+                    沐澄的創立，是為了提供一個如「澄光」般透亮且安穩的港灣。在這裡，沒有壓迫的視覺，只有低飽和的寧靜，協助你在深度放鬆中，輕輕撥開情緒的迷霧。
+                </p>
+                <p>
+                    透過專業的催眠引導，我們不僅是在解決課題，更是在陪伴你完成一次溫柔的自我賦權旅程。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主題區塊 -->
+    <section id="themes" class="py-24 px-6 bg-[#f9f7f2]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl font-bold mb-4 text-center section-underline">適合我的內在探索</h2>
+            <p class="text-center text-stone-400 mb-16 font-light text-sm tracking-widest">在平靜之中，遇見內在的光芒</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="p-8 rounded-[2rem] card-warm-hover text-center">
+                    <div class="text-3xl mb-5 opacity-80">✨</div>
+                    <h3 class="text-lg font-bold mb-4 text-stone-700 tracking-wider">前世回朔</h3>
+                    <p class="text-xs text-stone-400 leading-relaxed font-light">回溯靈魂的遠古印記，理解生命的藍圖與現世因緣。</p>
+                </div>
+                <div class="p-8 rounded-[2rem] card-warm-hover text-center">
+                    <div class="text-3xl mb-5 opacity-80">✨</div>
+                    <h3 class="text-lg font-bold mb-4 text-stone-700 tracking-wider">內在小孩</h3>
+                    <p class="text-xs text-stone-400 leading-relaxed font-light">擁抱那個等待被看見的小小自己，給予深層療癒與愛。</p>
+                </div>
+                <div class="p-8 rounded-[2rem] card-warm-hover text-center">
+                    <div class="text-3xl mb-5 opacity-80">✨</div>
+                    <h3 class="text-lg font-bold mb-4 text-stone-700 tracking-wider">元辰宮</h3>
+                    <p class="text-xs text-stone-400 leading-relaxed font-light">整理內在的心靈宮殿，透過顯化調整現世的生命能量。</p>
+                </div>
+                <div class="p-8 rounded-[2rem] card-warm-hover text-center">
+                    <div class="text-3xl mb-5 opacity-80">✨</div>
+                    <h3 class="text-lg font-bold mb-4 text-stone-700 tracking-wider">情緒探索</h3>
+                    <p class="text-xs text-stone-400 font-light">聽見焦慮與不安背後的聲音，尋找靈魂平和的出口。</p>
+                </div>
+                <div class="p-8 rounded-[2rem] card-warm-hover text-center">
+                    <div class="text-3xl mb-5 opacity-80">✨</div>
+                    <h3 class="text-lg font-bold mb-4 text-stone-700 tracking-wider">主題關係</h3>
+                    <p class="text-xs text-stone-400 leading-relaxed font-light">梳理人際與親密的互動模式，在關係中找回平衡。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服務項目 (價目表) -->
+    <section id="services" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-[#c9a66b] text-xl mb-4 block">🌀</span>
+                <h2 class="text-3xl font-bold tracking-widest text-stone-700">沐澄｜催眠 Hypnosis</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="rounded-[3rem] p-10 bg-white border border-stone-100 relative overflow-hidden card-warm-hover shadow-sm">
+                    <div class="bg-stone-50 px-5 py-1.5 rounded-full text-[#c9a66b] text-[10px] font-bold tracking-widest inline-block mb-6 border border-[#f4ebd0]">🌿 溫和內在引導</div>
+                    <h3 class="text-2xl font-bold text-stone-700 mb-6">溫和內在引導</h3>
+                    <div class="flex items-baseline mb-8">
+                        <span class="text-4xl font-bold text-[#c9a66b]">NT$3,600</span>
+                        <span class="text-stone-400 ml-3 font-light text-sm">/ 90 分鐘</span>
+                    </div>
+                    <p class="text-stone-500 mb-10 text-sm font-light">
+                        適合初次體驗，或已有特定主題、希望在安全節奏中進行探索與整理的你。
+                    </p>
+                    <a href="https://lin.ee/05af1Ag" target="_blank" class="block text-center w-full py-4 rounded-full border border-[#c9a66b] text-[#c9a66b] font-bold text-sm hover:bg-[#c9a66b] hover:text-white transition duration-300">諮詢與預約</a>
+                </div>
+                <div class="rounded-[3rem] p-10 bg-[#fdf6e3] border border-[#f4ebd0] relative overflow-hidden shadow-md card-warm-hover">
+                    <div class="bg-white px-5 py-1.5 rounded-full text-[#c9a66b] text-[10px] font-bold tracking-widest inline-block mb-6 border border-[#f4ebd0]">✨ 深度內在探索</div>
+                    <h3 class="text-2xl font-bold text-stone-700 mb-6">深度內在探索</h3>
+                    <div class="flex items-baseline mb-8">
+                        <span class="text-4xl font-bold text-[#c9a66b]">NT$4,500</span>
+                        <span class="text-stone-400 ml-3 font-light text-sm">/ 180 分鐘</span>
+                    </div>
+                    <p class="text-stone-500 mb-10 text-sm font-light">
+                        適合希望有完整時間沉澱、深入探索核心議題的你。能進行更完整的轉化與信念重塑。
+                    </p>
+                    <a href="https://lin.ee/05af1Ag" target="_blank" class="block text-center w-full py-4 rounded-full bg-[#c9a66b] text-white font-bold text-sm hover:bg-[#b08d55] transition duration-300 shadow-sm">深度預約</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行前須知 -->
+    <section id="notice" class="py-24 px-6 bg-[#f9f7f2]">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white p-12 rounded-[3.5rem] shadow-sm border border-[#f4ebd0]/50 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-[#c9a66b]/5 rounded-full -mr-16 -mt-16"></div>
+                <h2 class="text-2xl font-bold mb-12 text-center section-underline">行前須知</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10 text-stone-500">
+                    <div class="flex space-x-5 items-start">
+                        <div class="w-6 h-6 rounded-full border border-[#c9a66b] text-[#c9a66b] flex items-center justify-center shrink-0 text-[10px] font-bold">1</div>
+                        <p class="text-sm font-light leading-relaxed">催眠中您始終擁有自主權，請放心地跟隨引導進行潛意識對話。</p>
+                    </div>
+                    <div class="flex space-x-5 items-start">
+                        <div class="w-6 h-6 rounded-full border border-[#c9a66b] text-[#c9a66b] flex items-center justify-center shrink-0 text-[10px] font-bold">2</div>
+                        <p class="text-sm font-light leading-relaxed">前 2 小時請避免過飽與大量咖啡因攝取，保持身體最自然的狀態。</p>
+                    </div>
+                    <div class="flex space-x-5 items-start">
+                        <div class="w-6 h-6 rounded-full border border-[#c9a66b] text-[#c9a66b] flex items-center justify-center shrink-0 text-[10px] font-bold">3</div>
+                        <p class="text-sm font-light leading-relaxed">若是預約線上，請尋找絕對安靜且私人的空間，並備妥耳機與視訊設備，確保網路穩定。</p>
+                    </div>
+                    <div class="flex space-x-5 items-start">
+                        <div class="w-6 h-6 rounded-full border border-[#c9a66b] text-[#c9a66b] flex items-center justify-center shrink-0 text-[10px] font-bold">4</div>
+                        <p class="text-sm font-light leading-relaxed">請著寬鬆、不束縛身心的衣物，讓感官在舒適中全然綻放。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 預約方式：淺色區塊 -->
+    <section class="py-28 px-6 bg-[#fdf6e3] text-stone-700 overflow-hidden relative">
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-[#c9a66b]/5 rounded-full blur-[100px]"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <img src="Muchen Logo_1.jpg" alt="沐澄 Logo" class="h-16 mx-auto mb-8 opacity-40 grayscale" onerror="this.style.display='none'">
+            <h2 class="text-3xl font-bold mb-8 tracking-widest text-stone-800">準備好與內在的光相遇了嗎？</h2>
+            <p class="text-stone-400 mb-12 text-lg font-light tracking-widest opacity-80">讓溫柔的引導，帶領您找回本就屬於您的寧靜。</p>
+            <div class="flex flex-col items-center">
+                <!-- 已刪除 SVG 對話圖示，文字置中呈現 -->
+                <a href="https://lin.ee/05af1Ag" target="_blank" class="btn-cheng px-16 py-5 rounded-full flex justify-center items-center mb-8">
+                    <span class="text-xl font-bold tracking-[0.2em]">立即預約</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer class="bg-white py-14 text-center border-t border-[#f4ebd0]/30">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col items-center mb-6">
+                <img src="Muchen Logo_1.jpg" alt="沐澄 Logo" class="h-10 mb-4 opacity-30" onerror="this.style.display='none'">
+                <div class="text-stone-500 font-bold tracking-[0.2em] text-sm">沐澄光之所 Mucheng Light Place</div>
+            </div>
+            <p class="text-stone-400 text-[10px] font-light uppercase tracking-widest">© 2024 Mucheng Light Place | Healing your inner light</p>
+        </div>
+    </footer>
+
+</body>
+</html>
